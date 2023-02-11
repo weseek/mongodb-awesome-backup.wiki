@@ -4,11 +4,11 @@ When you create a release, a docker image with the same tag name as the newly cr
 
 # Procedure
 
-1. create a release
+1. create a Release
     * https://github.com/weseek/mongodb-awesome-backup/releases
     * Release description
-        * Tags: create a new one
-        * Example Release Notes:
+        * Tags: <create a new one>
+        * Notes: <refer bellow template>
             ```md
             * Supports
                 * Some changes not related to application functionality. #PRID
