@@ -1,1 +1,2 @@
-Welcome to the mongodb-awesome-backup wiki!
+* [[Versioning policy]]
+* [[Release Procedure (for developers)]]
