@@ -1,2 +1,2 @@
-* [[Versioning policy]]
+* [[Versioning Policy]]
 * [[Release Procedure (for developers)]]
