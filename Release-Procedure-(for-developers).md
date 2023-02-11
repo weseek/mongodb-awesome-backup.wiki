@@ -1,8 +1,8 @@
-# Release Summary
+# Summary
 
 When you create a release, a docker image with the same tag name as the newly created git tag name (version of `mongodb-awesome-backup`) will be saved on Docker Hub.
 
-# Release procedure
+# Procedure
 
 1. create a release
     * https://github.com/weseek/mongodb-awesome-backup/releases
